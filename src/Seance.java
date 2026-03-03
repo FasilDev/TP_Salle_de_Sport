@@ -1,10 +1,10 @@
 import java.time.LocalDateTime;
 
 public class Seance {
-    int id;
-    String nom;
-    LocalDateTime dateHeure;
-    int capaciteMax;
+    private int id;
+    private String nom;
+    private LocalDateTime dateHeure;
+    private int capaciteMax;
 
     public int getId() {
         return this.id;

@@ -1,7 +1,7 @@
 public class Prestation {
-    String code;
-    String libelle;
-    double prix;
+    private String code;
+    private String libelle;
+    private double prix;
 
     public String getCode() {
         return this.code;
