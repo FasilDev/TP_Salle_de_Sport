@@ -31,8 +31,21 @@ public class Reservation {
        statut = StatutReservation.ANNULEE;
     }
 
+    public Seance getSeance() {
+       return seance;
+    }
+
+    public Reservation(Seance s) {
+        this.seance = s;
+    }
+
+    public StatutReservation getStatut() {
+       return statut;
+    }
+
     public String toString() {
         return "Reservation : " + "\nSeance = " + seance + "\nStatut = " + statut + "\nPrestations = " + prestations +
                 "\nTotal = " + coutPrestations();
     }
 }
+
